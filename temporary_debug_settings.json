@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "PowerShell: Launch Script",
+            "type": "PowerShell",
+            "request": "launch",
+            "script": "${workspaceFolder}/SystemHealthCheck.ps1",
+            "args": ["-MemoryThresholdGB", "4", "-DiskThresholdPercent", "80"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "PowerShell: Attach to Process",
+            "type": "PowerShell",
+            "request": "attach",
+            "processId": "${command:PickProcess}",
+            "runspaceId": 1
+        }
+    ]
+}
